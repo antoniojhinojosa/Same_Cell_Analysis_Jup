@@ -3,6 +3,8 @@
 
 Defaults are set for RevOptoSST3 session 20261005. The TIFF stack is read
 one frame at a time, so even large recordings do not need to fit in RAM.
+Output TIFFs are saved one level above each FOV folder; filenames retain
+the source ori number (for example, SDori_00001_Ch1_nr.tif).
 """
 
 from __future__ import annotations
@@ -26,7 +28,7 @@ except ImportError as exc:
     ) from exc
 
 
-DEFAULT_ROOT = Path(r"C:\Data\RevOptoSST4\20261007")
+DEFAULT_ROOT = Path(r"C:\Data\RevOptoVIP5\20261209")
 DEFAULT_MAT = "Suite2P_out.mat"
 
 
@@ -319,7 +321,7 @@ def process_folder(folder: Path, args: argparse.Namespace) -> Path:
     mat_path = folder / args.mat_name
     if not mat_path.is_file():
         raise FileNotFoundError(mat_path)
-    output = folder / f"SD{source.name}"
+    output = folder.parent / f"SD{source.name}"
     if output.exists() and not args.overwrite:
         print(f"SKIP {folder.name}: {output.name} already exists (use --overwrite)")
         return output
