@@ -40,6 +40,18 @@ Open the relevant Jupyter notebook, update the experimental file paths and confi
 
 The output CSV files can also be imported into Igor Pro using the procedures in [IgorPro_BatchProcessingMice](https://github.com/antoniojhinojosa/IgorPro_BatchProcessingMice).
 
+## Population-level analysis
+
+The `Population_Analysis/` folder contains standalone Python scripts for analysing pooled data from Igor Pro without requiring individual neurons to be matched across sessions.
+
+| Script | Purpose |
+| --- | --- |
+| `Responsivity_FOV_LMM_Population.py` | LMM comparisons of responsive-cell counts per field of view across sessions. |
+| `Responsivity_FOV_LMM_Interactions.py` | Analysis of session effects and session × condition interactions. |
+| `Population_Opto_S1S6S7_LMM.py` | LMM analysis of optogenetic effects on response amplitude and adaptive index across sessions. |
+| `Relative_Change.py` | Calculation of percentage changes and propagation of the associated SEM. |
+
+Configure the input file paths and analysis settings before running each script.
 
 ## Licence
 
