@@ -14,6 +14,7 @@ The pipeline combines image registration, automated ROI matching, extraction of 
 | `Sess7` | Pairwise comparisons with responses to an orthogonal stimulus in session 7. |
 | `Opto` | Analysis of optogenetic silencing and activation across sessions. |
 | `RevOpto` | Quantification of optogenetic suppression within the targeted interneuron populations. |
+| `Population_Analysis` | Population-level statistical analyses of responsivity, response amplitude, adaptive index and optogenetic effects. |
 
 ## Analysis workflow
 
@@ -38,6 +39,7 @@ pip install notebook igor2 numpy pandas scipy matplotlib pycpd statsmodels openp
 Open the relevant Jupyter notebook, update the experimental file paths and configuration parameters, and run the cells sequentially.
 
 The output CSV files can also be imported into Igor Pro using the procedures in [IgorPro_BatchProcessingMice](https://github.com/antoniojhinojosa/IgorPro_BatchProcessingMice).
+
 
 ## Licence
 
