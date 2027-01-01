@@ -53,7 +53,11 @@ The `Population_Analysis/` folder contains standalone Python scripts for analysi
 
 Configure the input file paths and analysis settings before running each script.
 
-Running the complete analysis on the example dataset takes approximately 30 minutes on a standard desktop computer. Runtime varies with the number of fields of view, ROIs and sessions included in the analysis.
+## Example dataset and runtime
+
+Extract `20260923_SST_Hab_MLSpike_SameCell.zip` from the `Example_Data/` folder, open `Habituation/ROI_matching_S1S6_SST_Hab_MLSpike.ipynb`, update `PXP_PATH` to point to the extracted file and run all cells.
+
+The complete analysis takes approximately 30 minutes on a standard desktop computer. Runtime varies with the number of fields of view, ROIs and sessions included.
 
 ## Licence
 
