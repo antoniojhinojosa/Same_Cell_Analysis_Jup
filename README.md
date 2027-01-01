@@ -53,6 +53,8 @@ The `Population_Analysis/` folder contains standalone Python scripts for analysi
 
 Configure the input file paths and analysis settings before running each script.
 
+Running the complete analysis on the example dataset takes approximately 30 minutes on a standard desktop computer. Runtime varies with the number of fields of view, ROIs and sessions included in the analysis.
+
 ## Licence
 
 Apache License 2.0.
